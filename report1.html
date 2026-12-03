@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>陶芸に関する人物 | 桜釉のろくろ日記</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Maru+Gothic:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sakura:#f7c9d3;
+  --sakura-deep:#e58ea3;
+  --sakura-pale:#fdeef1;
+  --clay:#a39a91;
+  --clay-deep:#6f675f;
+  --clay-dark:#3f3a35;
+  --bg:#f3ecea;
+  --surface:#fbf7f6;
+  --text:#3f3a35;
+  --muted:#6f675f;
+  --line:#d9cfca;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --sakura:#c98a9a;--sakura-deep:#e9a3b4;--sakura-pale:#3a2b30;
+    --clay:#8a8279;--clay-deep:#b9b0a7;--clay-dark:#e7e0da;
+    --bg:#2a2623;--surface:#332e2b;--text:#eee8e3;--muted:#b9b0a7;--line:#4a443f;
+  }
+}
+:root[data-theme="dark"]{
+  --sakura:#c98a9a;--sakura-deep:#e9a3b4;--sakura-pale:#3a2b30;
+  --clay:#8a8279;--clay-deep:#b9b0a7;--clay-dark:#e7e0da;
+  --bg:#2a2623;--surface:#332e2b;--text:#eee8e3;--muted:#b9b0a7;--line:#4a443f;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;line-height:1.9;font-size:16px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--clay);z-index:10}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sakura-deep);outline-offset:3px}
+.serif{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif}
+
+header{background:var(--clay);color:#fff;position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) header{color:var(--clay-dark);background:#4a443f}:root:not([data-theme="light"]) body::before{background:#4a443f}}
+.bar{max-width:1040px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:1.15rem;font-weight:700;text-decoration:none;letter-spacing:.06em}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:6px;flex-wrap:wrap}
+nav a{display:block;padding:6px 14px;border-radius:999px;text-decoration:none;font-size:.95rem}
+nav a:hover{background:rgba(255,255,255,.2)}
+nav a[aria-current="page"]{background:var(--sakura);color:#3f3a35}
+
+main{max-width:1040px;margin:0 auto;padding:44px 20px 24px}
+.crumb{font-size:.9rem;color:var(--muted);margin:0 0 12px}
+h1{font-size:clamp(1.7rem,4.6vw,2.4rem);margin:0 0 8px;font-weight:700;letter-spacing:.05em}
+.lead{margin:0 0 28px;color:var(--muted)}
+
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.person{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--sakura-deep);border-radius:12px;padding:18px 22px}
+.person h2{margin:0;font-size:1.25rem;font-weight:700;letter-spacing:.04em}
+.person .years{display:inline-block;margin:6px 0 10px;padding:1px 12px;border-radius:999px;background:var(--sakura-pale);color:var(--clay-deep);font-size:.85rem;border:1px solid var(--line)}
+.person p{margin:0}
+
+.back{display:inline-block;margin:36px 0 0;padding:10px 24px;border-radius:999px;border:2px solid var(--clay-deep);text-decoration:none;font-weight:500}
+.back:hover{background:var(--line)}
+footer{text-align:center;padding:28px 20px 40px;color:var(--muted);font-size:.9rem}
+@media (max-width:700px){.people{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand serif" href="index.html">桜釉のろくろ日記</a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="blog.html">ブログ</a></li>
+        <li><a href="gallery.html" aria-current="page">ギャラリー</a></li>
+        <li><a href="about.html">このサイトについて</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <p class="crumb"><a href="gallery.html">ギャラリー</a> ＞ 特集ページ</p>
+  <h1 class="serif">陶芸に関する人物</h1>
+  <p class="lead">陶芸の歴史に名前を残した人たちを、生まれた年の古い順に紹介します。</p>
+
+  <ul class="people">
+    <li class="person">
+      <h2 class="serif">李参平（り さんぺい）</h2>
+      <span class="years">生年不詳 〜 1655年</span>
+      <p>朝鮮出身の陶工。豊臣秀吉の朝鮮出兵のときに日本へ渡り、佐賀の有田で磁器の原料になる陶石を見つけたと伝わります。有田焼の祖とされる人物です。</p>
+    </li>
+    <li class="person">
+      <h2 class="serif">楽長次郎（らく ちょうじろう）</h2>
+      <span class="years">生年不詳 〜 1589年</span>
+      <p>京都の職人で、千利休の求めに応じて茶碗を焼き、楽焼の初代とされています。ろくろを使わず手で形を作る、茶の湯のための器です。</p>
+    </li>
+    <li class="person">
+      <h2 class="serif">本阿弥光悦（ほんあみ こうえつ）</h2>
+      <span class="years">1558年 〜 1637年</span>
+      <p>書や蒔絵にも優れた芸術家で、茶碗づくりでも名を残しました。作と伝わる楽茶碗「不二山」は国宝に指定されています。</p>
+    </li>
+    <li class="person">
+      <h2 class="serif">初代 酒井田柿右衛門（さかいだ かきえもん）</h2>
+      <span class="years">1596年 〜 1666年</span>
+      <p>有田の陶工で、磁器に赤い絵付けをする赤絵の技法を完成させたと伝わります。柿右衛門の名は代々受け継がれ、現在も続いています。</p>
+    </li>
+    <li class="person">
+      <h2 class="serif">尾形乾山（おがた けんざん）</h2>
+      <span class="years">1663年 〜 1743年</span>
+      <p>絵師・尾形光琳の弟。京都で窯を開き、器に自由な絵付けをした作品で知られます。兄と協力して作った器も残っています。</p>
+    </li>
+    <li class="person">
+      <h2 class="serif">ジョサイア・ウェッジウッド</h2>
+      <span class="years">1730年 〜 1795年</span>
+      <p>イギリスの陶工であり実業家。1759年にウェッジウッド社を創業し、品質を安定させる工夫で陶器づくりを産業として大きく発展させました。</p>
+    </li>
+    <li class="person">
+      <h2 class="serif">板谷波山（いたや はざん）</h2>
+      <span class="years">1872年3月14日 〜 1963年10月10日</span>
+      <p>茨城出身で、近代の陶芸を切り開いた一人。やわらかい光をまとったような釉薬の作品で知られ、陶芸家として初めて文化勲章を受けました。</p>
+    </li>
+    <li class="person">
+      <h2 class="serif">北大路魯山人（きたおおじ ろさんじん）</h2>
+      <span class="years">1883年12月23日 〜 1959年12月21日</span>
+      <p>書や篆刻、料理にも通じた芸術家。「器は料理の着物」という考えで、料理を盛るための器を数多く作りました。</p>
+    </li>
+    <li class="person">
+      <h2 class="serif">富本憲吉（とみもと けんきち）</h2>
+      <span class="years">1886年6月5日 〜 1963年6月8日</span>
+      <p>奈良出身。自分で考えた図案で模様を描くことを大切にし、色絵磁器の作品で人間国宝に認定されました。</p>
+    </li>
+    <li class="person">
+      <h2 class="serif">バーナード・リーチ</h2>
+      <span class="years">1887年1月5日 〜 1979年5月6日</span>
+      <p>イギリスの陶芸家。日本で陶芸を学び、帰国後はイギリスの港町セント・アイヴスに窯を開きました。東洋と西洋をつなぐ存在です。</p>
+    </li>
+    <li class="person">
+      <h2 class="serif">柳宗悦（やなぎ むねよし）</h2>
+      <span class="years">1889年3月21日 〜 1961年5月3日</span>
+      <p>民藝運動を始めた思想家。名もない職人が作る日用品の美しさを見いだし、1936年に日本民藝館を開きました。</p>
+    </li>
+    <li class="person">
+      <h2 class="serif">河井寛次郎（かわい かんじろう）</h2>
+      <span class="years">1890年8月24日 〜 1966年11月18日</span>
+      <p>京都を拠点に活動した陶芸家。多彩な釉薬と力強い形が特徴で、民藝運動にも加わりました。文化勲章や人間国宝を辞退したことでも知られます。</p>
+    </li>
+    <li class="person">
+      <h2 class="serif">濱田庄司（はまだ しょうじ）</h2>
+      <span class="years">1894年12月9日 〜 1978年1月5日</span>
+      <p>栃木の益子に窯を構え、地元の土と釉薬で素朴な器を作りました。民藝運動の中心人物の一人で、人間国宝に認定されています。</p>
+    </li>
+  </ul>
+
+  <a class="back" href="gallery.html">ギャラリーにもどる</a>
+</main>
+
+<footer>© 桜釉のろくろ日記</footer>
+</body>
+</html>
